@@ -1,0 +1,17 @@
+{
+  "name": "pdf-audio-reader",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "prepare:www": "node scripts/copy-pdfjs.js"
+  },
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^5.1.0",
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
+    "pdfjs-dist": "3.11.174"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.4"
+  }
+}
